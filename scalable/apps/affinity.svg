@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg5"
+   xml:space="preserve"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs2"><linearGradient
+       id="linearGradient1"><stop
+         style="stop-color:#effbe5;stop-opacity:1;"
+         offset="0"
+         id="stop1" /><stop
+         style="stop-color:#c6f5a1;stop-opacity:1;"
+         offset="1"
+         id="stop2" /></linearGradient><linearGradient
+       id="linearGradient8241"><stop
+         style="stop-color:#72a551;stop-opacity:1;"
+         offset="0"
+         id="stop8237" /><stop
+         style="stop-color:#91ce65;stop-opacity:1;"
+         offset="0.05"
+         id="stop9349" /><stop
+         style="stop-color:#72a551;stop-opacity:1;"
+         offset="0.1"
+         id="stop21746" /><stop
+         style="stop-color:#72a551;stop-opacity:1;"
+         offset="0.89999998"
+         id="stop21940" /><stop
+         style="stop-color:#91ce65;stop-opacity:1;"
+         offset="0.94999999"
+         id="stop9351" /><stop
+         style="stop-color:#72a551;stop-opacity:1;"
+         offset="1"
+         id="stop8239" /></linearGradient><linearGradient
+       xlink:href="#linearGradient8241"
+       id="linearGradient8243"
+       x1="11.5"
+       y1="120.5"
+       x2="116.5"
+       y2="120.5"
+       gradientUnits="userSpaceOnUse" /><linearGradient
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="64"
+       y1="7.5"
+       x2="64"
+       y2="110.37766"
+       gradientUnits="userSpaceOnUse" /></defs><g
+     id="layer2"
+     style="display:inline"><rect
+   style="display:inline;fill:url(#linearGradient8243);fill-opacity:1"
+   id="rect440"
+   width="105"
+   height="105"
+   x="11.5"
+   y="15.5"
+   rx="13"
+   ry="13" /><rect
+   style="display:inline;fill:url(#linearGradient2);fill-opacity:1"
+   id="rect358"
+   width="105"
+   height="105"
+   x="11.5"
+   y="7.5"
+   rx="13"
+   ry="13" /><rect
+   style="display:inline;fill:#a7f175;fill-opacity:1;stroke-width:0.959575"
+   id="rect338"
+   width="100.75533"
+   height="100.75533"
+   x="13.622334"
+   y="9.6223326"
+   rx="12"
+   ry="12" />
+		
+	<path
+   d="m 61.672859,80.238423 c -4.603883,0 -7.532541,-2.792926 -7.532541,-6.335257 0,-15.159253 39.864055,-18.194022 39.864055,-34.292797 0,-9.820997 -11.376403,-14.053933 -25.898548,-14.053933 -8.833723,0 -18.821844,1.63499 -28.098138,4.560554 V 49.322159 C 53.677852,39.36543 68.866286,35.103312 78.649701,35.103312 c 6.151771,0 10.325905,1.716343 10.325905,4.791788 0,12.670513 -54.979979,10.662807 -54.979979,38.041602 0,10.494358 7.215975,16.506861 17.368126,16.506861 15.356,0 26.971153,-14.923156 35.660741,-33.114084 l 1.760555,0.632244 C 84.208579,73.078154 74.738192,85.26719 72.893633,93.102588 H 92.663398 V 52.566055 h -4.565859 c -6.627502,14.401887 -16.339734,27.67281 -26.42468,27.67281"
+   style="clip-rule:evenodd;fill:#000000;fill-rule:nonzero;stroke-width:0.442128;stroke-linejoin:round;stroke-miterlimit:2"
+   id="path1" /></g><style
+     type="text/css"
+     id="style1">
+	.st0{clip-path:url(#SVGID_00000101076283012793058550000013277607966434688140_);}
+	.st1{fill:#6D4AFF;}
+	.st2{fill:#1B1340;}
+	.st3{fill-rule:evenodd;clip-rule:evenodd;fill:#6D4AFF;}
+	.st4{fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_00000143612414778509468690000005354010894178983867_);}
+	.st5{fill:url(#SVGID_00000164510369689970512730000008890151008062097281_);}
+</style><style
+     type="text/css"
+     id="style1-7">
+	.st0{clip-path:url(#SVGID_00000101076283012793058550000013277607966434688140_);}
+	.st1{fill:#6D4AFF;}
+	.st2{fill:#1B1340;}
+	.st3{fill-rule:evenodd;clip-rule:evenodd;fill:#6D4AFF;}
+	.st4{fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_00000143612414778509468690000005354010894178983867_);}
+	.st5{fill:url(#SVGID_00000164510369689970512730000008890151008062097281_);}
+</style></svg>
